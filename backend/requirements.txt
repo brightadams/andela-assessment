@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+langgraph
+langchain
+langchain-openai
+langchain-mcp-adapters
+httpx
+python-dotenv
+pydantic
+sse-starlette

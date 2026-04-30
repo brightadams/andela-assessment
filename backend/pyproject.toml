@@ -1,0 +1,29 @@
+[project]
+name = "backend"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "chromadb>=1.5.8",
+    "kubernetes==28.1.0",
+    "langchain>=0.3.27",
+    "langchain-community>=0.3.30",
+    "langchain-openai>=0.3.33",
+    "langchain-text-splitters>=1.1.2",
+    "langgraph>=1.1.9",
+    "onnxruntime<1.21.0",
+    "pymongo==4.5.0",
+    "python-dotenv==1.0.0",
+    "rank-bm25==0.2.2",
+    "requests>=2.32.5",
+    "schedule==1.2.0",
+    "openai>=1.68.2",
+    "openai-agents>=0.0.15",
+    "fastapi",
+    "langchain-mcp-adapters",
+    "mcp",
+    "pydantic",
+    "python-dotenv",
+    "uvicorn"
+]
